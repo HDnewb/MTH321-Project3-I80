@@ -2,7 +2,7 @@
 
 Keji Chen, Yixun Wu and Dongdong Hao · Team S
 
-[Full report by page](pages/README.md) · [Contribution and evidence](Dongdong_Hao.md) · [Data and reproducibility](../submission/README.md)
+[Full report by page](pages/README.md) · [吴逸勋’s statement](Yixun_Wu.md) · [Dongdong Hao’s statement](Dongdong_Hao.md) · [Data and reproducibility](../submission/README.md)
 
 ## What moves upstream?
 
