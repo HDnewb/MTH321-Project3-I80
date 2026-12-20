@@ -1,6 +1,6 @@
 # Traffic Flow on I-80 · 35 pages
 
-[Text edition](../README.md) · [Dongdong Hao’s statement and commits](../Dongdong_Hao.md)
+[Text edition](../README.md) · [吴逸勋’s statement and evidence](../Yixun_Wu.md) · [Dongdong Hao’s statement and commits](../Dongdong_Hao.md)
 
 [1 · Title and abstract](#page-1)  
 [2 · Contents](#page-2)  
@@ -238,9 +238,9 @@
 
 ## Page 34
 
-[Yixun Wu](page-34.svg)
+[Yixun Wu (吴逸勋) statement](../Yixun_Wu.md) · [blank form preview](page-34.svg)
 
-![Yixun Wu](page-34.svg)
+![Yixun Wu (吴逸勋) page preview](page-34.svg)
 
 ## Page 35
 
