@@ -25,4 +25,8 @@ import diagnostics
 diagnostics.main()
 for image in list(Path('outputs').glob('*.png')) + list(Path('outputs').glob('*.gif')):
     image.replace(Path('../figures') / image.name)
-print('PASS: complete. Tables in code/outputs and plots in figures.')
+import verify_scores
+verify_scores.main()
+import overview
+overview.main()
+print("PASS: complete. Tables in code/outputs and figures in figures/.")
