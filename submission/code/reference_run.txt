@@ -1,0 +1,120 @@
+Linux x86_64 3.12.16 2.3.5 2.2.3 3.10.8
+Rusanov 0.006565327727814383 0.004565327727814384 0.010508133252197063 0.010491466585531675
+Classical LF 0.013258711594770966 0.011258711594770964 0.01839455678803775 0.01837789012137236
+Lax-Wendroff 0.00363735283536087 0.002768222331825757 0.02158333333333333 0.02160000000000194
+Godunov 0.002236938067475002 0.0002369380674750138 0.0052897255692677244 0.005273058902602352
+MUSCL 0.002057316104812776 5.731610481278765e-05 0.0004146657100995213 0.000397999043434841
+540 peak road 84.12378879507524 ledger at 660 and 900 [6.60000000e+02 8.41237888e+01 2.56630078e+01 7.33369922e+01
+ 1.98000000e+02 2.08301515e+02 5.00222086e-12] [9.00000000e+02 3.64003935e+01 3.73864031e+01 9.76135969e+01
+ 2.70000000e+02 3.52301515e+02 6.87805368e-12] residual 6.87805368215777e-12
+congested by ramp [516 735]
+180 peak road 55.675913140951415 ledger at 660 and 900 [6.60000000e+02 5.56759131e+01 6.60000000e+01 3.30000000e+01
+ 1.98000000e+02 1.96412399e+02 4.20641300e-12] [9.00000000e+02 2.36759131e+01 9.00000000e+01 4.50000000e+01
+ 2.70000000e+02 3.12412399e+02 3.69482223e-12] residual 6.991740519879386e-12
+congested by ramp never
+           test     N  step_cap  steps        L1   seconds
+method                                                    
+Godunov  target   640  0.000703    143  0.000034  0.004628
+MUSCL    target    40  0.011250      9  0.000036  0.000504
+Rusanov  target  2560  0.000176    569  0.000047  0.047996
+Pulse retries, minimum, maximum, mass drift 75 -5.797986844533384e-13 0.9998949371417863 0.0
+Alternating mode 0.9 0.04398046511104005
+Alternating mode 1.1 12.839184645488663
+Linearisation 0.3 0.01 0.00028199977552412214
+Linearisation 0.3 0.001 2.819997759062609e-05
+Linearisation 0.7 0.01 0.0002819997755270087
+Linearisation 0.7 0.001 2.819997761571713e-05
+Periodic translation, constant states, Riemann fluxes, TV and storage passed.
+Data SHA256 b8de1abaedee553256f55aac7abdaabb79b69f09a638700469ec7c7fbd851fc0
+Ramp transitions {0: 70, 1: 67, 2: 68}
+method   Godunov      LF      LW   MUSCL  Persistence  Rusanov  Upwind   WENO5
+horizon                                                                       
+10        49.127  43.364  53.247  49.954       54.450   44.231  50.998  50.191
+30        68.365  61.302  76.890  68.674       80.982   60.966  72.529  68.556
+60        88.332  89.257  94.401  86.767       94.824   83.752  81.048  86.985
+horizon         
+10       LF         9
+30       Rusanov    6
+         LF         3
+60       Upwind     9
+Name: count, dtype: int64
+method  Godunov            LF            LW         MUSCL        Persistence      Rusanov        Upwind         WENO5       
+            min    max    min    max    min    max    min    max         min  max     min    max    min    max    min    max
+horizon                                                                                                                     
+10        0.081  0.098  0.200  0.204  0.001  0.025  0.066  0.083         0.0  0.0   0.181  0.188  0.060  0.064  0.064  0.079
+30        0.107  0.158  0.208  0.246  0.038  0.058  0.101  0.154         0.0  0.0   0.201  0.252  0.084  0.106  0.101  0.156
+60       -0.024  0.082  0.014  0.062 -0.048  0.019 -0.024  0.100         0.0  0.0   0.049  0.123  0.055  0.156 -0.021  0.098
+Max retries 0
+          issue        mae    change
+subcells                            
+1         720.0  89.066978  0.000000
+2         720.0  88.251781  2.412466
+4         720.0  88.175883  2.762700
+Cutoff tests passed.
+method   Godunov     LF     LW  MUSCL  Persistence  Rusanov  Upwind  WENO5
+horizon                                                                   
+10         49.13  43.36  53.25  49.95        54.45    44.23   51.00  50.19
+30         68.37  61.30  76.89  68.67        80.98    60.97   72.53  68.56
+60         88.33  89.26  94.40  86.77        94.82    83.75   81.05  86.99
+method  Godunov      LF      LW   MUSCL  Persistence  Rusanov  Upwind   WENO5
+issue                                                                        
+600       81.32   52.35   84.16   77.24       114.18    59.33   89.74   77.40
+660       92.07  116.05  110.44   91.94        76.23    98.08   71.31   92.18
+720      114.84  119.06  115.21  113.80        94.38   115.81   82.99  114.55
+780       50.58   56.13   52.72   47.27        80.52    45.19   56.35   47.21
+840      112.78  111.89  119.78  115.07       118.38   111.72  121.15  114.93
+counts horizon
+10    160
+30    160
+60    147
+dtype: int64
+wins by issue horizon     10       30       60
+issue                           
+600         LF  Rusanov       LF
+660         LF  Rusanov   Upwind
+720      WENO5   Upwind   Upwind
+780         LF  Rusanov  Rusanov
+840         LF       LF  Rusanov
+method            winner  Rusanov_minus_upwind
+omitted horizon                               
+600     10            LF             -4.104400
+        30       Rusanov             -8.216055
+        60        Upwind             11.919320
+660     10            LF             -7.464413
+        30       Rusanov            -14.038445
+        60       Rusanov             -3.991851
+720     10            LF             -9.272878
+        30            LF            -17.574240
+        60       Rusanov             -5.677103
+780     10       Rusanov             -6.260744
+        30            LF             -7.039611
+        60        Upwind              6.563549
+840     10            LF             -6.734078
+        30       Rusanov            -10.948962
+        60        Upwind              4.505417
+method   Godunov      LF      LW   MUSCL  Persistence  Rusanov  Upwind   WENO5
+horizon                                                                       
+10         63.73   57.20   68.78   64.68        72.00    57.68   66.12   64.78
+30         87.68   85.66   96.76   88.62       106.10    81.43   92.47   88.63
+60        118.25  112.51  123.85  117.34       118.24   108.79  103.48  117.39
+method   Godunov      LF      LW   MUSCL  Persistence  Rusanov  Upwind   WENO5
+horizon                                                                       
+10         58.33   53.74   64.95   59.47        74.69    53.53   64.78   59.80
+30         82.23   82.80   86.30   81.67        98.62    78.65   86.84   81.57
+60        112.95  135.99  118.59  111.99       107.33   116.14   94.98  112.40
+High support counts horizon
+10    55
+30    56
+60    55
+dtype: int64
+Crossings (support, none, one, several) 10 21 9 60
+Crossings (support, none, one, several) 20 21 9 60
+Crossings (support, none, one, several) 30 21 9 60
+Five-minute peak 0 587.5
+Five-minute peak 30 437.5
+Five-minute peak 60 487.5
+Global fit 33.11893953825206 964.2891760029672
+Paired central range Rusanov [-15.979589    37.40723845]
+Paired central range MUSCL [-13.3916831   28.01534449]
+Minute block slope range [-17.7712237   -8.53657278]
+Runtime in seconds 13.79
