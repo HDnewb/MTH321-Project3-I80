@@ -24,4 +24,4 @@ These figures pool five forecast times under one calibration. Removing the forec
 | Were future observations excluded? | [Calibration and replay](submission/code/replay.py) | [Issue-level errors](submission/code/outputs/issues.csv) |
 | How sensitive were the rankings? | [Sensitivity analysis](submission/code/audit.py) | [Cell-level scores as text](report/scores/README.md) |
 
-[Original PDF snapshot](deliverables/MTH321_Project3_I80_Report_FINAL.pdf) · [Figures and animation](submission/figures) · [Submission history](report/Dongdong_Hao.md#repository-evidence)
+[Contribution evidence](report/Dongdong_Hao.md#repository-evidence) · [Figures and animation](submission/figures)
