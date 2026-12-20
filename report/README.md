@@ -2,7 +2,7 @@
 
 Keji Chen, Yixun Wu and Dongdong Hao · Team S
 
-[Full report by page](pages/README.md) · [Contribution and evidence](Dongdong_Hao.md) · [Data and reproducibility](../submission/README.md)
+[Archived report by page](pages/README.md) · [Contribution and evidence](Dongdong_Hao.md) · [Data and reproducibility](../submission/README.md)
 
 ## What moves upstream?
 
@@ -58,4 +58,4 @@ The table gives pooled mean absolute errors in veh/mi with a calibration thresho
 
 At 60 s, signed upwind leads in all nine calibrations. These calibrations reuse the same five forecasts. Omitting either the 660 s or 720 s forecast reverses the advantage over Rusanov at the representative calibration. The data support a conclusion about this afternoon. A second day would test how well the ranking transfers.
 
-[Cell-level scores](scores/README.md) · [Sensitivity to issue time](pages/README.md#page-29) · [AI use and verification](pages/README.md#page-31) · [References](pages/README.md#page-32)
+[Cell-level scores](scores/README.md) · [Sensitivity to issue time](pages/README.md#page-29) · [AI use and independent check](Dongdong_Hao.md#ai-use-and-independent-check) · [References](pages/README.md#page-32)

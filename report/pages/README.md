@@ -1,4 +1,6 @@
-# Traffic Flow on I-80 · 35 pages
+# Traffic Flow on I-80 · Archived page previews
+
+These 35 pages show an earlier report. For the current wording, see [Dongdong Hao’s contribution](../Dongdong_Hao.md) and [AI use and independent check](../Dongdong_Hao.md#ai-use-and-independent-check).
 
 [Text edition](../README.md) · [Dongdong Hao’s statement and commits](../Dongdong_Hao.md)
 

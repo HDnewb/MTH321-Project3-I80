@@ -2,7 +2,7 @@
 
 MTH321 · Project 3 · Team S · Keji Chen, Yixun Wu and Dongdong Hao
 
-**[Read the report](report/README.md)** · **[Dongdong Hao’s contribution](report/Dongdong_Hao.md)** · [All 35 pages](report/pages/README.md) · [Reproduce the study](submission/README.md)
+**[Read the report](report/README.md)** · **[Dongdong Hao’s contribution](report/Dongdong_Hao.md)** · [AI use and independent check](report/Dongdong_Hao.md#ai-use-and-independent-check) · [Archived page previews](report/pages/README.md) · [Reproduce the study](submission/README.md)
 
 Does resolving a shock more sharply improve a traffic forecast? On a 100-cell test, Godunov produced a transition 1.63 cells wide and classical Lax–Friedrichs 8.20 cells wide. On I-80, Lax–Friedrichs had the lowest 10-second error. The preferred method changed with the forecast horizon.
 
